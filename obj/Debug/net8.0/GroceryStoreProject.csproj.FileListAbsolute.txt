@@ -1,0 +1,14 @@
+C:\ISRPO_Project_Afanasev\bin\Debug\net8.0\GroceryStoreProject.exe
+C:\ISRPO_Project_Afanasev\bin\Debug\net8.0\GroceryStoreProject.deps.json
+C:\ISRPO_Project_Afanasev\bin\Debug\net8.0\GroceryStoreProject.runtimeconfig.json
+C:\ISRPO_Project_Afanasev\bin\Debug\net8.0\GroceryStoreProject.dll
+C:\ISRPO_Project_Afanasev\bin\Debug\net8.0\GroceryStoreProject.pdb
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.AssemblyInfoInputs.cache
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.AssemblyInfo.cs
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.csproj.CoreCompileInputs.cache
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.dll
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\refint\GroceryStoreProject.dll
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.pdb
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\GroceryStoreProject.genruntimeconfig.cache
+C:\ISRPO_Project_Afanasev\obj\Debug\net8.0\ref\GroceryStoreProject.dll
